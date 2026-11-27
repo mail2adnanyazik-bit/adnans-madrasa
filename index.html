@@ -14,7 +14,7 @@
   <div class="topbar">
     <div class="container topbar-inner">
       <span>Live online classes &middot; Small batches &middot; Worldwide</span>
-      <span class="topbar-right">Questions? <a href="mailto:hello@adnansmadrasa.local">hello@adnansmadrasa.local</a></span>
+      <span class="topbar-right">Questions? <a href="mailto:mail2adnanyazik@gmail.com">mail2adnanyazik@gmail.com</a></span>
     </div>
   </div>
 
@@ -33,13 +33,14 @@
         <a href="#main">Home</a>
         <a href="#subjects">Subjects</a>
         <a href="#why">Why us</a>
-        <a href="#steps">How it works</a>
         <a href="#packages">Packages</a>
+        <a href="#signup">Signup</a>
+        <a href="#feedback">Feedback</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
 
-      <a class="btn btn-small header-cta" href="#contact">Register your child</a>
+      <a class="btn btn-small header-cta" href="#signup">Register your child</a>
     </div>
   </header>
 
@@ -56,7 +57,7 @@
             child by name, built around your family's week and your time zone.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Register your child <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-primary" href="#signup">Register your child <span aria-hidden="true">&rarr;</span></a>
             <a class="btn btn-ghost" href="#subjects">Explore subjects</a>
           </div>
           <ul class="chips" aria-label="Subjects we teach">
@@ -191,27 +192,61 @@
             <p class="price">$59<span>/ month</span></p>
             <p class="plan-note">Two live classes a week</p>
             <ul><li>Qur'an &amp; Tajwid</li><li>Arabic basics</li><li>Weekly parent note</li></ul>
-            <a class="btn btn-primary btn-full" href="#contact">Enquire</a>
+            <a class="btn btn-primary btn-full" href="#signup">Enquire</a>
           </article>
           <article class="card plan featured">
             <p class="plan-name">Whole child</p>
             <p class="price">$99<span>/ month</span></p>
             <p class="plan-note">Three live classes a week</p>
             <ul><li>Everything in Foundations</li><li>Moral studies</li><li>Academic support</li><li>Monthly progress review</li></ul>
-            <a class="btn btn-primary btn-full" href="#contact">Enquire</a>
+            <a class="btn btn-primary btn-full" href="#signup">Enquire</a>
           </article>
           <article class="card plan">
             <p class="plan-name">Full programme</p>
             <p class="price">$139<span>/ month</span></p>
             <p class="plan-note">Four live classes a week</p>
             <ul><li>Everything in Whole child</li><li>Abacus or Malayalam</li><li>Hifz support</li><li>Termly planning call</li></ul>
-            <a class="btn btn-primary btn-full" href="#contact">Enquire</a>
+            <a class="btn btn-primary btn-full" href="#signup">Enquire</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="voices">
+    <section class="section" id="signup">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Signup</p>
+          <h2>Register your child</h2>
+          <p>Send us the details and we will reply with a free lesson and a timetable that fits your family. The form goes straight to our inbox.</p>
+          <p class="contact-detail"><strong>Prefer email?</strong><br><a href="mailto:mail2adnanyazik@gmail.com">mail2adnanyazik@gmail.com</a></p>
+        </div>
+        <form class="contact-form" action="https://formsubmit.co/mail2adnanyazik@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Adnan's Madrasa — New signup">
+          <input type="hidden" name="_next" value="https://mail2adnanyazik-bit.github.io/adnans-madrasa/thanks.html">
+          <label>Parent's name<input name="parent" type="text" required autocomplete="name"></label>
+          <label>Email address<input name="email" type="email" required autocomplete="email"></label>
+          <label>Phone or WhatsApp<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>Child's name<input name="child" type="text" required></label>
+          <label>Child's age<input name="age" type="number" min="3" max="18" required></label>
+          <label>School syllabus<input name="syllabus" type="text" placeholder="CBSE, ICSE, IGCSE, state board..."></label>
+          <label>Subjects of interest
+            <select name="subject">
+              <option>Qur'an &amp; Tajwid</option>
+              <option>Arabic</option>
+              <option>Islamic &amp; moral studies</option>
+              <option>Abacus &amp; mental maths</option>
+              <option>Academic tuition</option>
+              <option>Malayalam</option>
+            </select>
+          </label>
+          <label>Preferred class time<input name="time" type="text" placeholder="e.g. weekday evenings, UK time"></label>
+          <label>Anything else?<textarea name="message" rows="3"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send registration</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="voices">
       <div class="container">
         <header class="section-head">
           <p class="eyebrow">From parents</p>
@@ -222,6 +257,25 @@
           <blockquote class="card">"The weekly note actually tells us what happened. We can ask her about something real instead of 'what did you learn today?'" <cite>&mdash; Parent, UAE</cite></blockquote>
           <blockquote class="card">"Three children in the batch, and the teacher knew exactly which sound each one was struggling with." <cite>&mdash; Parent, Canada</cite></blockquote>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="feedback">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Feedback</p>
+          <h2>Tell us how we are doing</h2>
+          <p>A compliment, a correction or a suggestion from a parent or student is welcome. It arrives in the same inbox as registrations.</p>
+          <p class="contact-detail"><strong>Email</strong><br><a href="mailto:mail2adnanyazik@gmail.com">mail2adnanyazik@gmail.com</a></p>
+        </div>
+        <form class="contact-form" action="https://formsubmit.co/mail2adnanyazik@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Adnan's Madrasa — Feedback">
+          <input type="hidden" name="_next" value="https://mail2adnanyazik-bit.github.io/adnans-madrasa/thanks.html">
+          <label>Your name<input name="name" type="text" required autocomplete="name"></label>
+          <label>Email address<input name="email" type="email" required autocomplete="email"></label>
+          <label>Your feedback<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send feedback</button>
+        </form>
       </div>
     </section>
 
@@ -246,11 +300,13 @@
         <div>
           <p class="eyebrow">Contact</p>
           <h2>Come and see a lesson</h2>
-          <p>Tell us a little about your child and we will get back to you with a time that works. This form is a local demo &mdash; nothing is sent anywhere.</p>
-          <p class="contact-detail"><strong>Email</strong><br><a href="mailto:hello@adnansmadrasa.local">hello@adnansmadrasa.local</a></p>
+          <p>Tell us a little about your child and we will get back to you with a time that works. Enquiries arrive in our inbox directly.</p>
+          <p class="contact-detail"><strong>Email</strong><br><a href="mailto:mail2adnanyazik@gmail.com">mail2adnanyazik@gmail.com</a></p>
           <p class="contact-detail"><strong>Hours</strong><br>Monday to Saturday, 9am &ndash; 9pm local time</p>
         </div>
-        <form class="contact-form" id="contactForm" novalidate>
+        <form class="contact-form" action="https://formsubmit.co/mail2adnanyazik@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Adnan's Madrasa — Enquiry">
+          <input type="hidden" name="_next" value="https://mail2adnanyazik-bit.github.io/adnans-madrasa/thanks.html">
           <label>Parent's name<input name="parent" type="text" required autocomplete="name"></label>
           <label>Email address<input name="email" type="email" required autocomplete="email"></label>
           <label>Child's age<input name="age" type="number" min="3" max="18" required></label>
@@ -266,7 +322,6 @@
           </label>
           <label>Anything else?<textarea name="message" rows="4"></textarea></label>
           <button class="btn btn-primary" type="submit">Send enquiry</button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -283,11 +338,12 @@
       </div>
       <nav aria-label="Footer navigation">
         <a href="#subjects">Subjects</a>
-        <a href="#why">Why us</a>
+        <a href="#signup">Signup</a>
+        <a href="#feedback">Feedback</a>
         <a href="#packages">Packages</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <p class="copyright">&copy; <span id="year">2026</span> Adnan's Madrasa. Local demo site.</p>
+      <p class="copyright">&copy; <span id="year">2026</span> Adnan's Madrasa. All rights reserved.</p>
     </div>
   </footer>
 

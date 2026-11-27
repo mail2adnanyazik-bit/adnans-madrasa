@@ -21,21 +21,3 @@ const year = document.getElementById('year');
 if (year) {
   year.textContent = String(new Date().getFullYear());
 }
-
-const form = document.getElementById('contactForm');
-const status = document.getElementById('formStatus');
-
-if (form && status) {
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-
-    if (!form.checkValidity()) {
-      status.textContent = 'Please fill in your name, a valid email and your child’s age.';
-      return;
-    }
-
-    const parent = form.elements.parent.value.trim().split(/\s+/)[0];
-    status.textContent = `Thank you, ${parent}. This is a local demo, so nothing was sent — connect a backend to receive enquiries.`;
-    form.reset();
-  });
-}
